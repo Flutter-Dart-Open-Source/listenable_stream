@@ -28,7 +28,7 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   rxdart: ^0.28.0
-  rxdart_ext: ^0.3.0
+  rxdart_ext: ^0.4.0
   disposebag: ^1.5.1
   flutter_disposebag: ^1.1.0
   flutter_bloc_pattern: ^3.0.0
